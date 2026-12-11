@@ -6,11 +6,11 @@ authors:
 lastUpdated: 2026-09-28
 ---
 
-根据学习目标和期望的深入程度选择研讨会。**入门体验**提供 GitHub Copilot 引导式介绍，**真实场景开发**则使用完整应用程序和团队待办事项，练习面向生产环境的工作流。
+根据学习目标和希望深入了解的程度选择研讨会。**入门体验**提供 GitHub Copilot 引导式介绍；**真实场景开发**则使用完整应用程序和团队待办事项，练习面向生产环境的工作流。
 
 ## 入门体验
 
-从聚焦的引导式体验开始，无需现有代码库即可了解 GitHub Copilot 产品的主要功能。
+从聚焦的引导式体验开始，了解 GitHub Copilot 产品的主要功能，无需准备现有代码库。
 
 ### [GitHub Copilot app 导览][first-steps-app]
 
@@ -40,4 +40,4 @@ lastUpdated: 2026-09-28
 [first-steps-app]: first-steps/copilot-app/
 [first-steps-cli]: first-steps/copilot-cli/
 [first-steps-vscode]: first-steps/vscode/
-[real-world-development]: ../real-world-development/
+[real-world-development]: real-world-development/
